@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        
+        
+        function punteggio(tiri){
+            let somma = 0;
+            for(let i = 1; i <= tiri; i++){
+                somma = somma + Math.floor(Math.random() * 6) + 1;
+            }
+            return somma;
+        }
+        
+        
+// diverso numero di tiri per i due personaggi
+
+
+
+
+
+        let tiro1 = Number(prompt('personaggio 1 inserisci il numero di tiri'));
+        let tiro2 = Number(prompt('personaggio 2 inserisci il numero di tiri'));
+        
+        
+        punteggio(tiro1);
+        punteggio(tiro2);
+        
+        if(punteggio(tiro1) > punteggio(tiro2)){
+            console.log(`vince il personaggio 1 con ${punteggio(tiro1)} punti`);
+        } else if(punteggio(tiro2) > punteggio(tiro1)){
+            console.log(`vince il personaggio 1 con ${punteggio(tiro2)} punti`);
+        } else {
+            console.log(`pareggio con ${punteggio(tiro1)} punti ciascuno`);
+        }
+        
+        
+// stesso numero di tiri per entrambi i personaggi
+
+
+        
+        // let tiro = Number(prompt('inserisci il numero di tiri'));
+        
+        
+        
+        // let tiro1 = punteggio(tiro);
+
+        // let tiro2 = punteggio(tiro);
+        
+        
+        // if(tiro1 > tiro2){
+        //     console.log(`vince il personaggio 1 con ${tiro1} punti`);
+        // } else if(tiro2 > tiro1){
+        //     console.log(`vince il personaggio 2 con ${tiro2} punti`);
+        // } else {
+        //     console.log(`pareggio con ${tiro1} punti ciascuno`);
+        // }
+        
+        
+    </script>
+</body>
+</html>
